@@ -1,1 +1,2 @@
--[] Create a python program that is always running and will require you to put in a password every 24 hours. If you don't put in a password every 24 hours then it will e-mail a message to a predefined person.
+- Create a python program that is always running and will require you to put in a password every 24 hours. If you don't put in a password every 24 hours then it will e-mail a message to a predefined person.
+- Figure out how to pull instagram accounts by # of followers. How to pull by a specific hashtag. 
